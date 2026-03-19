@@ -1,0 +1,11 @@
+/vendor
+/frontend/runtime
+/frontend/web/assets
+/backend/runtime
+/backend/web/assets
+/console/runtime
+.env
+/common/config/*-local.php
+/frontend/config/*-local.php
+/backend/config/*-local.php
+/console/config/*-local.php
